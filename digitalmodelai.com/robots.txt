@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://digitalmodelai.com/sitemap.xml
